@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/care-membrane-mcp -->
-[![MCP Scorecard: 80/100](https://img.shields.io/badge/proofof.ai-80%2F100-5b21b6)](https://proofof.ai/scorecard/care-membrane-mcp.html)
 
 # Care Membrane MCP
 
@@ -78,7 +77,6 @@ MIT © [CSOAI-ORG](https://github.com/CSOAI-ORG)
 </p>
 # Care Membrane Safety MCP Server
 [![GitHub stars](https://img.shields.io/github/stars/CSOAI-ORG/care-membrane-mcp)](https://github.com/CSOAI-ORG/care-membrane-mcp/stargazers)
-
 
 > **By [MEOK AI Labs](https://meok.ai)** — Sovereign AI tools for everyone.
 
@@ -164,11 +162,8 @@ Build something that touches users? You need compliance. MEOK ships 38 governanc
 npx meok-setup --pack governance
 ```
 
-
 → Full catalogue: [councilof.ai](https://councilof.ai)
 → MEOK AI Labs: [meok.ai](https://meok.ai)
-
-
 
 ## Protocol coverage + Universal PAYG
 
@@ -208,7 +203,6 @@ Pair this with the MEOK chain that turns one agent action into ONE signed compli
 6. **agent-incident-relay-mcp** — broadcast incidents to 5 regimes simultaneously
 
 See [https://meok.ai](https://meok.ai) for the architecture and [https://meok.ai/demo](https://meok.ai/demo) for the live in-browser demo.
-
 
 ## See also
 
