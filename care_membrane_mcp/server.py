@@ -13,9 +13,9 @@ Run:     python server.py
 
 import sys, os
 sys.path.insert(0, os.path.expanduser('~/clawd/meok-labs-engine/shared'))
-from auth_middleware import check_access
+from .auth_middleware import check_access
 try:
-    from compliance_neural import ComplianceNeuralNet
+    from .compliance_neural import ComplianceNeuralNet
 except Exception:
     class ComplianceNeuralNet:
         def __init__(self, *a, **k): pass
